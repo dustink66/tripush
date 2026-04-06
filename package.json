@@ -1,0 +1,45 @@
+{
+  "name": "tripush",
+  "version": "1.0.0",
+  "description": "CLI tool for Tripush - Multi-tenant Travel Website Hosting Platform",
+  "main": "src/index.js",
+  "bin": {
+    "tripush": "./src/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "tripush",
+    "trip",
+    "hosting",
+    "travel",
+    "website",
+    "multi-tenant"
+  ],
+  "author": "Tripush Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dustink66/tripush.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dustink66/tripush/issues"
+  },
+  "homepage": "https://tripush.com",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "axios": "^1.6.2",
+    "form-data": "^4.0.0",
+    "archiver": "^6.0.1",
+    "fs-extra": "^11.2.0",
+    "configstore": "^5.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
